@@ -1,0 +1,22 @@
+{
+  "name": "Cascara Coffee Shop",
+  "short_name": "Cascara",
+  "description": "Coffee shop artisanal à Aix-en-Provence. Click & Collect disponible.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#004D3C",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
